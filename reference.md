@@ -88,6 +88,14 @@
 
 ---
 
+- **标题**: Building always-on agents
+- **URL**: <https://claude.com/resources/articles/building-always-on-agents>
+- **来源**: Claude Resources（Anthropic）
+- **标签**: agent, orchestration, always-on, event-driven, scheduling, memory, permissions, outbox
+- **摘要**: Anthropic 介绍如何构建可跨会话主动工作的 Agent。文章拆解了事件收件箱、定时器、记忆、权限和消息发件箱五个组件，说明 Agent 如何在事件到达或定时器到期时启动一次运行，在结束时保存状态，并通过发件箱交付结果或请求用户审批。
+
+---
+
 ## Agent 记忆
 
 - **标题**: The components of agent memory
