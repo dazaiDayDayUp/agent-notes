@@ -14,6 +14,14 @@
 
 ---
 
+- **标题**: Automating eval design and hillclimbing with Claude
+- **URL**: <https://claude.dev/blog/automating-eval-design-and-hillclimbing/>
+- **来源**: Claude Blog（Lance Martin）
+- **标签**: agent, evals, eval-design, hillclimbing, claude-code, grader, overfitting
+- **摘要**: 介绍如何选取贴近生产的评估样本、校准评分器并测量评估噪声，以及如何在 Claude Code 中用 `/claude-api build-eval` 构建评估、用 `/claude-api hillclimb` 逐轮优化提示词或技能，并通过留出的测试集检查过拟合。
+
+---
+
 - **标题**: Before You Ship Your Agent: A Five-Step Path to Evaluations You Can Trust
 - **URL**: <https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust/4532311>
 - **来源**: Microsoft Foundry Blog（Microsoft Tech Community）
